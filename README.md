@@ -122,7 +122,7 @@ MIT — feel free to fork, modify, and use.
 
 ## 👤 Author
 
-Built by **Emirhan Kaymakçı**
+Built by **Emirhan Kaymakçıoğlu**
 
 🔗 Follow me on [LinkedIn](https://www.linkedin.com/in/emirhankaymakc1/) for more builds like this.
 
